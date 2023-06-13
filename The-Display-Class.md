@@ -1,7 +1,11 @@
 ## The Display Class:
 
+The Display Class is the View in the MVC / MVVM pattern. It's closely tied to the API Factory class, to the extent that it requires an (extension of the) API Factory as an argument to it's constructor.
+
+There is [a more detailed explanation](https://github.com/keithricker/essence-framework-wiki/wiki/API-Factory-Class) of the Factory and the relationship between them in the API Factory docs.
+
 ***Arguments:***
-1.  a ***factory class*** (class) for retreiving the desired records,
+1.  a ***factory class*** (class) for retrieving the desired records,
 2.  a ***config object:*** (object) key/value pairs (optional).
 
 **The Factory:** includes a static method that returns an array of ***profiles*** (records). Each record being an object with key/value pairs representing the data: i.e. { author:"JK Rowling", book: "Harry Potter" }
