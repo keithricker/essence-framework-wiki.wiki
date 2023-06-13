@@ -181,7 +181,7 @@ To disable the animation altogether, you can set the Display's animation propert
 
 View further documentation of the other classes composing the framework:
 
-- APIFactory
+- [APIFactory](https://github.com/keithricker/essence-framework-wiki/wiki/API-Factory-Class)
 
 - [Element Class](https://github.com/keithricker/essence-framework-wiki/wiki/Element-Class)
 
