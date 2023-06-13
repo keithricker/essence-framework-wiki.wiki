@@ -1,6 +1,6 @@
 ### Essence, a microframework for a dynamic, API driven front end.
 
-The goal of Essense is to simplify the creation of a lower-frills API-based application; displaying retreived records as a list, grid, etc. It's both an opinionated and an unopinionated framework; you can follow it's way of doing things, or just borrow features that are useful. It is a front-end first framework, inspired by ViewJS in the sense that a lot more of your work will be done in the .html files, whereas with React, more of your time will be spent in the .js files. At the same time, it borrows the basic concepts from Reacts's use of components and state management.
+The goal of Essense is to simplify the creation of a lower-frills API-based application; displaying retrieved records as a list, grid, etc. It's both an opinionated and an unopinionated framework; you can follow it's way of doing things, or just borrow features that are useful. It is a front-end first framework, inspired by ViewJS in the sense that a lot more of your work will be done in the .html files, whereas with React, more of your time will be spent in the .js files. At the same time, it borrows the basic concepts from Reacts's use of components and state management.
 
 Essense is going back to 2010 and bringing back Class-based object-oriented programming, consisting mostly of 3 classes that can be extended to take advantage of all the auto-magic. Or you can just use some of it's many static methods and sprinkle in a little magic here and there.
 
@@ -75,7 +75,7 @@ First you would extend the Base Factory Class (**APIFactory**) and define a ***g
 
 -  <strong>parent:</strong> The id of the parent element to attach the records to.
 
--  <strong>fields:</strong> (optional but recommended) The fields that will be pulled from the returned profile record and actually displayed (i.e. title, author, image). Example: <i></i> By default, all record fields will be stored in memory, and if your *fetchRecords* method already returns only the necessary fields, you're good. It is useful for keeping track of which displays are utilizing which variables.
+-  <strong>fields:</strong> (optional but recommended) The fields that will be pulled from the returned profile record and actually displayed (i.e. title, author, image). Example: <i></i> By default, all record fields will be stored in memory, and if your *getProfiles* method already returns only the necessary fields, you're good. It is useful for keeping track of which displays are utilizing which variables.
 
         { 
 		  fields: ['author', 'image', 'description']
@@ -119,7 +119,7 @@ Start with the author profile
 	  titles: [
 	    "the Shining",
 	    "Carrie",
-	    "Pet Cemetary"
+	    "Pet Cemetery"
 	  ]
 	}
 	
@@ -135,7 +135,7 @@ Create a template function that lists out each title
 	      
 	}
 	
-And finally a Template that shows the author followed by a list of their titles using the previous function. We're passing assing in the array of titles from the author profile.
+And finally a Template that shows the author followed by a list of their titles using the previous function. We're passing in the array of titles from the author profile.
     
     const author_template = (author) => (`
 	    
@@ -157,7 +157,7 @@ The Display instance has a session object that handles persistence. The session.
 
 ### html:
 
-The **html** property of the **Display** instance allows for breaking out of the "list of things" nature of the framework thus far. The html property of the Display instance is an object mapping representing a collection of HTML elements outside of the Display (or inside) that you'd like to be dynamic. Like the elements discussed thus far, they do offer a level of control, including templating and auto-rerendering.
+The **html** property of the **Display** instance allows for breaking out of the "list of things" nature of the framework thus far. The html property of the Display instance is an object mapping representing a collection of HTML elements outside of the Display (or inside) that you'd like to be dynamic. Like the elements discussed thus far, they do offer a level of control, including templating and auto re-rendering.
 
 The diagram shows the basic flow. From the html, you apply a "data-template" property to the tags where you'd like dynamic content from an html item of the display.
 
