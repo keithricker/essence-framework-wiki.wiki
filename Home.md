@@ -23,7 +23,7 @@ Documentation is provided below. For illustrative purposes, I'm using *books* an
 
 -  **Templates and template Variations:** Functions that returning dynamic HTML components, re-rendering based on changes to it's variables. Unlike traditional component-based structure, the dynamic elements are flagged within the attributes of the HTML elements, relying less on Javascript templates.
 
--  **Profile:** An instance of the Book class; i.e. an individual ***record*** or retrieved from the API. In our example, it would be a single book.
+-  **Profile:** An instance of the Book class; i.e. an individual ***record*** retrieved from the API. In our example, it would be a single book.
 
 	example :
 
