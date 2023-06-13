@@ -183,7 +183,7 @@ View further documentation of the other classes composing the framework:
 
 - APIFactory
 
-- Element Class
+- [Element Class](https://github.com/keithricker/essence-framework-wiki/wiki/Element-Class)
 
 
 
