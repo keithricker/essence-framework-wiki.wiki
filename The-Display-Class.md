@@ -1,5 +1,3 @@
-## The Display Class:
-
 The Display Class is the View in the MVC / MVVM pattern. It's closely tied to the API Factory class, to the extent that it requires an (extension of the) API Factory as an argument to it's constructor. It's a class for holding all of the display properties of the profiles (derived from the profile's APIFactory class), and ultimately rendering the various elements's templates in to HTML Elements and attaching them to the DOM.
 
 There is [a more detailed explanation](https://github.com/keithricker/essence-framework-wiki/wiki/API-Factory-Class) of the Factory and the relationship between them in the API Factory docs.
