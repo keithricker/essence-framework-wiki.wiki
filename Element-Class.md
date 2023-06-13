@@ -1,6 +1,8 @@
-In the Display Class documentation, one of the features outlined was the html property, and how it allows for dynamic element creation that updates based on property changes. These elements of the Display's **html** property are instances of their own class, aptly titled **Element**.   
+In the Display Class documentation, one of the features outlined was the html property, and how it allows for dynamic element creation that updates based on property changes. These elements of the Display's **html** property are instances of their own class, aptly titled **Element**. Some of this will be a repeat of previous documentation, but we'll be taking a bit of a deeper dive. 
 
-Some of this will be a repeat of previous documentation, but we'll be taking a bit of a deeper dive. Here is an outline of the Element class' structure:
+The Element class' role in the process is to serve as an extension of the Display, but at the element level. When a new Display executes, it instantiates a new **element** for each profile received from the API call. The element then renders the record's template in to an HTML element, among it's other responsibilities.
+
+Here is an outline of the Element class' structure:
 
 <img src="https://i.ibb.co/80LPQC6/diagram4.png" width="70%" />
 
