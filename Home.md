@@ -1,6 +1,6 @@
 ### Essence, a microframework for a dynamic, API driven front end.
 
-The goal of Essense is to simplify the creation of a lower-frills API-based application; displaying retrieved records as a list, grid, etc. It's both an opinionated and an unopinionated framework; you can follow it's way of doing things, or just borrow features that are useful. It is a front-end first framework, inspired by ViewJS in the sense that a lot more of your work will be done in the .html files, whereas with React, more of your time will be spent in the .js files. At the same time, it borrows the basic concepts from Reacts's use of components and state management.
+The goal of Essense is to simplify the creation of a lower-frills API-based application; displaying retrieved records as a list, grid, etc. It's both an opinionated and an unopinionated framework; you can follow it's way of doing things, or just borrow features that are useful. It is a front-end first framework, inspired by VueJS in the sense that a lot more of your work will be done in the .html files, whereas with React, more of your time will be spent in the .js files. At the same time, it borrows the basic concepts from Reacts's use of components and state management.
 
 Essense is going back to 2010 and bringing back Class-based object-oriented programming, consisting mostly of 3 classes that can be extended to take advantage of all the auto-magic. Or you can just use some of it's many static methods and sprinkle in a little magic here and there.
 
